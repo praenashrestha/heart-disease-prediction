@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-89c882350a8142d396c0342eb7c145ba/artifacts
+creation_timestamp: 1755887527626
+experiment_id: '403705983448926461'
+last_updated_timestamp: 1755887531520
+model_id: m-89c882350a8142d396c0342eb7c145ba
+model_type: null
+name: logistic_regression_model
+source_run_id: 6c235ea9af6e45a3a8653a5232d3fb6f
+status: 2
+status_message: null

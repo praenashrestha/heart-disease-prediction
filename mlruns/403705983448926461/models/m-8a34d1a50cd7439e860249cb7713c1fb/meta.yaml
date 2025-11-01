@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-8a34d1a50cd7439e860249cb7713c1fb/artifacts
+creation_timestamp: 1755885367832
+experiment_id: '403705983448926461'
+last_updated_timestamp: 1755885371229
+model_id: m-8a34d1a50cd7439e860249cb7713c1fb
+model_type: null
+name: svm_model
+source_run_id: 6e411b76bce24c7f9d7354b627db788d
+status: 2
+status_message: null

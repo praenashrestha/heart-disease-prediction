@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-043a77751f6243798178fc62785b3ddf/artifacts
+creation_timestamp: 1755887518381
+experiment_id: '403705983448926461'
+last_updated_timestamp: 1755887522218
+model_id: m-043a77751f6243798178fc62785b3ddf
+model_type: null
+name: knn_model
+source_run_id: d4974662b88748b0abecd2b616b55d31
+status: 2
+status_message: null

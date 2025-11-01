@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-f8ffa26c50b94dc78594bada6d2ef789/artifacts
+creation_timestamp: 1755885240094
+experiment_id: '403705983448926461'
+last_updated_timestamp: 1755885244091
+model_id: m-f8ffa26c50b94dc78594bada6d2ef789
+model_type: null
+name: decision_tree_model
+source_run_id: af986120a65543768a5b881ab95f5067
+status: 2
+status_message: null

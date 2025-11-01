@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/6c235ea9af6e45a3a8653a5232d3fb6f/artifacts
+end_time: 1755887531567
+entry_point_name: ''
+experiment_id: '403705983448926461'
+lifecycle_stage: active
+run_id: 6c235ea9af6e45a3a8653a5232d3fb6f
+run_name: logistic_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755887526864
+status: 3
+tags: []
+user_id: Dell

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/5eba28aa127d4c7383a4a69004b4d183/artifacts
+end_time: 1755885644656
+entry_point_name: ''
+experiment_id: '403705983448926461'
+lifecycle_stage: active
+run_id: 5eba28aa127d4c7383a4a69004b4d183
+run_name: knn
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755885638237
+status: 3
+tags: []
+user_id: Dell

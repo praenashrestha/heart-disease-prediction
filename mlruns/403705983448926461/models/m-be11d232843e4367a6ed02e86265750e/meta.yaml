@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-be11d232843e4367a6ed02e86265750e/artifacts
+creation_timestamp: 1755887510014
+experiment_id: '403705983448926461'
+last_updated_timestamp: 1755887517409
+model_id: m-be11d232843e4367a6ed02e86265750e
+model_type: null
+name: random_forest_model
+source_run_id: 26c6391a304740f6817fc41b42d9282d
+status: 2
+status_message: null

@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/Dell/Desktop/heart-disease-system/mlruns/403705983448926461/models/m-f8ffa26c50b94dc78594bada6d2ef789/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.3.1
+model_id: m-f8ffa26c50b94dc78594bada6d2ef789
+model_size_bytes: 4923
+model_uuid: m-f8ffa26c50b94dc78594bada6d2ef789
+prompts: null
+run_id: af986120a65543768a5b881ab95f5067
+utc_time_created: '2025-08-22 17:54:00.260490'
